@@ -1,0 +1,1416 @@
+
+ continental cc _______________________ 9
+ dark origin __________________________ 8
+ beach bar wallet _____________________ 7
+ log __________________________________ 6
+ vm ___________________________________ 5
+ vagonm _______________________________ 4
+ spooky bits __________________________ 3
+ crak news ____________________________ 2
+ get a room ___________________________ 1
+
+ 
+ ________________________________________
+
+ node.page devider - - - - - - - - - - - 
+ ________________________________________
+
+
+ - - - - - - - - - - - - - - - - - - - - 
+ get a room -------------------------- 01
+ - - - - - - - - - - - - - - - - - - - - 
+
+ a flag realm insurgency plug-in 
+ set in place to record flag arrivals 
+ at trybal ip.s
+
+ to bypass booking dependencies from 
+ established companies in the tourist 
+ sector 
+ - booking.com
+ - rbnb
+ - tripadvisor 
+
+ ENTITIES 
+ - room host
+ - room owner 
+ - housekeeping 
+ - vm reception 
+ - decoration 
+
+ - - - - - - - - - - - - - - - - - - - - 
+ 
+             room booking form
+ name                               text
+ address                            text
+ contact number email       email.mobile
+ check-in date                      date 
+ ip location                    location 
+ room number                         num
+ check-out date                     date
+ total days                          num
+ number of adults                    num   
+ number of children                  num
+ advanced payment                    num
+ total payable amount                num
+ comments room.host/guest           text  
+ days since last order / remaining  
+                         todays date
+
+ 
+ - - - - - - - - - - - - - - - - - - - - 
+ crak news --------------------------- 2
+ - - - - - - - - - - - - - - - - - - - - 
+
+ section                  trybal affairs 
+ language                    sub english 
+ edition                          nubian 
+ format                      pen & paper 
+ HQ.location                   incubator 
+ db.location                      school 
+ subscription.ip.s                   ... 
+ version                        headline 
+ sections
+   todate
+   local 
+   subroutine 
+   culture 
+   watergate 
+   hacks
+   reports 
+   wanted 
+   flag infestation 
+   solar plane
+   - add - 
+   - add - 
+ 
+ - - - - - - - - - - - - - - - - - - - -
+ 
+ TODATE 
+ <<< img
+ center.left  | circle of symbols
+ center       | interference pulse waves 
+ center.right | table with flagged people 
+ bottom       | text / two realms 
+                colliding only one can
+                survive 
+ >>> 
+ - failed island negotiations regarding 
+   the indian occupation on the island 
+ - watergate testimony from punic 
+   survivor 
+ - new crak map just landed on the market
+  
+ - - - - - - - - - - - - - - - - - - - - 
+
+ FLAG INFESTATION 
+ nubian requests for assistance after 
+ indian occupation of half from elephant 
+ island and yamaikan king private 
+ enterprise on the other half 
+ RELATED 
+ + failed local invasion negotiation 
+ + yugos.cc active mission directive 
+ + yug.os enforces agreement 
+ - missing invasion report 
+
+ LOCAL 
+ midbelt nile further escalation on 
+ nubian grounds 
+ failed negotiations amongst locals 
+ the yamaika king and the columbian to
+ address the indian occupation on the 
+ island 
+
+ SUBROUTINE 
+ yug.os enforces 75 years old agreement 
+ with the trybal councils
+
+ SUBROUTINE 
+ yugos central command 
+ active mission directive 
+ purge the trybal sector from flag 
+ infestation 
+ RELATED 
+ - face.ban
+ - state.dismantling yugoslavia 
+ 
+ - - - - - - - - - - - - - - - - - - - -
+ 
+ CULTURE 
+ noobian lifestyle 
+ 12:00 o'clock noon is good morning 
+ RELATED 
+ - commons
+ - mating rituals 
+
+ LOCAL
+ appearance on three elders at the port 
+ late in the evening caught the attention 
+ from the surroundings 
+ distinct in the forehead markings and
+ council clothing 
+ rumors spread that maybe there are 
+ survivors from the elders hall destroyed
+ the first day of the invasion 
+
+ WANTED 
+ bob marley for not finishing the job 
+
+ TECH
+ valley of mangos 
+ new crak map just landed on the market 
+ encompassing unaccounted sectors and 
+ many subnet ips
+ the map have dev boss imprints all over 
+ it
+
+ - - - - - - - - - - - - - - - - - - - -  
+
+ FLAG INFESTATION 
+ unpleasant disturbance on trybal
+ equilibrium true out the island 
+ repeated appearance of flying metal
+ machines this morning woke up the island 
+ locals
+ fear spread like cancer 
+ explicit message some say from the flags
+ new invading force on the horizont
+
+ WATERGATE 
+ punic survivor confirms witnessing 
+ activation on the watergate mechanism 
+ during the renaissance
+ a procedure hosted in secret on free 
+ city territory 
+
+ SOLAR PLANE
+ solar.sector.map confirmes alignment on
+ unfinished dyson sphere with location of
+ honypot moon colony 
+ the duration of the alignment is not yet 
+ determinent so as the fate of the colony
+
+ LOCAL
+ the island is ravaged by panter attacks 
+ new reports arrived from the robot
+ people 
+ second in a series attack after the 
+ port massacre 
+ 
+ - - - - - - - - - - - - - - - - - - - -
+ 
+ WANTED 
+ zero cool for murder 
+ british flag authoritys just issued 
+ planet wide arrest warrant for the 
+ notorious zero cool
+ assassination took place in the city of
+ lille france where to the injuries 
+ succumbed the target napoleon bonaparta
+ regarding this event german authoritys 
+ revealed that to the same person 
+ previously was denied access to german 
+ territories 
+
+ MYSTERY
+ cairo under sidge 
+ new academi report spreads light on
+ cairos besieger origin
+ pinpointed at the belts from the other
+ side of juprock this mystery comes to
+ end
+ additionally valley rumors claim the 
+ sidge was initiated by the greek refusal 
+ to submit to ET request making the city
+ of cairo with its 20 million souls the
+ most recent battlefield for settling 
+ millenniums old conflict 
+ a depth from pharaonic times to the sea 
+ people by both the people of egypt and
+ the greek community is the reason for
+ the grim days ahead 
+ 
+ - - - - - - - - - - - - - - - - - - - -
+
+ REPORT SPOOKY BITS
+
+ a bold and spooky maneuver at 
+ down town cairo 
+ despite all odds on the horizont
+ assembly from bits and pieces of 
+ international environment hosted on
+ pharaonic lands in a city under sidge 
+ from not identified alien conscience 
+ surrounded by neverending conflict
+ sudanese refugees to the south 
+ rebelling territories in libya to the 
+ west israeli palestinian stand.out to
+ the north accompanied by persian 
+ excursions from the east and all of that
+ spiced up with the worst economic 
+ depression egypt has seen in centuries 
+ elegantly managed by egyptian flag 
+ authorities 
+ as the senior voice putit
+  'the wrong location 
+   at the wrong time 
+   with the worst team 
+   just f...... PERFECT' 
+
+ at the helm recently elected without any
+ objections for the position company 
+ CEO: yosef buddy
+ previous working experience: none
+ working days since birth: less than 1
+ interesting choice many would argue 
+ considering the ppp.weight this start-up
+ possesses under the hood 
+
+ amongst the many ppp adventures on 
+ display without doubt the most prominent 
+ frontliner is the new 0 gravity training 
+ program commonly referred as the african 
+ space program with traced origin back to 
+ the great war and datasets stolen from 
+ japanese and nazi institutions
+
+ between the public figures with
+ footprint on the program are
+ mr unpleasant, academi representatives, 
+ and members from denova foundation 
+
+ engaging times ahead for all
+ participants 
+ godspeed gen.wsw 
+
+ desert valley report: terrasa wild
+
+
+ - - - - - - - - - - - - - - - - - - - - 
+ spooky bits -------------------------- 3
+ - - - - - - - - - - - - - - - - - - - - 
+
+                 WEBSITE
+ OUR STORY
+
+ idea can travel beyond time 
+ can mutate shrink and grow 
+ be transformed by the souls it meets 
+ can be influenced by other ideas 
+ be recycled in something more or less 
+ can manifest itself in the moment 
+ it represents the closest thing to 
+ immortality what we as a species have
+ achieved 
+ 
+ as any other idea spooky bits has
+ its own shadowy history 
+ starting as a spark with pure intentions 
+ shaped by the lifes of immigrants 
+ refugees and fighters 
+ it moved from the void of the freezing 
+ ice to the depths of the burning hells
+
+ it grow with each challenge 
+ adapted to new realities while staying 
+ faithful to the story of the souls it
+ touched 
+
+ well that was the past 
+ as for the future 
+
+ unwritten fantasy of hopes and dreams 
+ a desire to expand and reach beyond the 
+ current state of civilization 
+ a conscience choice to challenge the 
+ limitations of society and
+ one.s.self
+
+ take part in this future 
+ with all its beauty and ugliness 
+ let your actions in the moment 
+ pave the way across the stars 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ TEAM
+
+ composition of restless souls 
+ each one with its own footprint 
+ growing bit by bit 
+ with each success and failure 
+ creative umbrella set up to answer 
+ any social or technological call
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ WHAT WE DO
+
+ creative studio established in egypt 
+ and hosting hub for shadowy projects 
+ all over the world 
+ main focus on the gaming sector 
+ educational frontier with civil and 
+ military backgrounds 
+ accompanied by variety of generational 
+ training programs complimentary to the 
+ challenge of the day
+
+ - - - - - - - - - - - - - - - - - - - - 
+ 
+ CODE OF CONDUCT 
+
+ to bridge unnecessary conflict and 
+ support fast to instant conflict
+ resolution while taking in account the
+ historic elements and events that took
+ place on this location and the diversity
+ that manifested expressed in number of
+ religions trybes nationalities and other 
+ construct beliefs 
+
+ WE THE SPOOKY BITS STAFF 
+ compiled this code of conduct for any
+ visitor or future staff member 
+ present.active on company grounds or its
+ proximity 
+
+ WE DONT JUDGE ANYONE BY
+ species race color shape believe skill
+ but we do classify those features in
+ some of our projects 
+
+ WHAT WE DO TAKE IN ACCOUNT 
+ is the competence motivation and 
+ determination of your sole 
+ important for participating on any
+ spooky bits project 
+
+ RECORDED CASE.CONFLICTS 
+ - skin contact 
+ - any not authorized avi recording 
+ - ritual from any background origin 
+ - pets // exception by ppp related
+   events 
+
+ ------
+
+ add story // the budist monks
+ add conflict.case // 
+ add comment // till the last election 
+ add revision 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ PROJECTS 
+
+ agent snitch 
+ element unlished 
+ crak news 
+ map desert valley 
+ ask the girls in cairo 
+ get a room 
+ company registry 
+ soul register 
+ coffe at m
+ one call away 
+ the sidge of cairo 
+ - add - 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+                    PPP
+
+ AGENT SNITCH 
+ 
+ chat gtp second worst enemy 
+ this piece of code was built to dial 
+ with the pesky redundant questions from
+ the sapien species about this place
+ in brutality honest manners and
+ unhealthy dose of humor 
+
+ residing at the ama section at least for 
+ the moment awaiting to satisfy any
+ visitors curiosity 
+
+ in line with the laziness of its 
+ creators he tends to be buggy and
+ lagging from tome to time
+
+ dev.txt | operating mode | datasets 
+ 
+ - - - - - - - - - - - - - - - - - - - - 
+ 
+ ELEMENT UNLISHED 
+
+ written by syrian refugee 
+ illustrated by number of digital nomads
+ and set in production by spooky bits 
+ all around egypt 
+ for the youngest generation this role 
+ playing adventure opens a portal to
+ elemental realm depths 
+
+ get familiar with periodic elements 
+ their interactions and the processes 
+ associated with them
+ explore the world country by country 
+ test your skills in the arena 
+ restore balance across the map
+ 
+ - competitive events 
+ - engineering challenges
+ - team building 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ CRAK NEWS 
+
+ subscribe to timeless information 
+ unseen unspoken unheard 
+ until now 
+
+ news across realms with
+ mr unpleasant as first author 
+ and numerous contributions 
+
+ open position
+ - crak reporter
+ - advisory board sit.holder 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ SECTOR MAP DESERT VALLEY 
+
+ the frontier to millenniums old desire 
+ for solar colonization began in the 
+ desert 
+
+ across generational endeavor tuned with 
+ state of art technologies resources and
+ responsibilities finally mature enough 
+ and put to the test 
+
+ real time 2D.3D.VR terrain and process 
+ visualization 
+ information captured with dedicated 
+ class.geostorm satellite sets
+
+ - collonys
+ - supply routes 
+ - wetter vortexing
+ - geoengineering 
+ - bioengineering
+ - else
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ ASK THE GIRLS I CAIRO 
+
+ outsourced service from former class
+ circles is now the prime occupation for
+ a group of dedicated individuals with 
+ headquartered in giza egypt 
+
+ secure transport on D5 property across 
+ borders is what defines this service 
+
+ coast to coast 
+ anytime anywhere 
+
+ project that inspired the creation of 
+ sp.rt anime movie sequel 
+
+ - - - - - - - - - - - - - - - - - - - 
+
+ GET A ROOM 
+
+ alternative booking app
+ initially developed in aswan startup 
+ incubator 
+
+ now deployed and testing in closed beta
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ COMPANY REGISTRY 
+
+ wgate compliant company registry 
+ early access by invitation only 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ SOULE REGISTRY 
+
+ for some opportunities on the horizont
+ for others... 
+ you'll figure something out
+
+ entry state
+ - by project 
+ - by sector 
+
+ id type 
+ - refugee 
+ - nomad
+ - expat
+ - else
+
+      'fear is incompetent teacher' 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ COFFE AT M
+
+ cultural crossroad for
+ moment that counts 
+ recipe by madam m
+
+ a street startup for
+ the genuine corner coffe
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ ONE CALL AWAY 
+
+ the art of seduction 
+ across color class and 
+ social sectors
+
+ continental voice web services 
+ - leader board
+ - team building events 
+ - competition 
+
+ bw satire 
+ expose social circles 
+ set the colors at war
+
+ pg -18+ 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ THE SIDGE OF CAIRO 
+
+ artistic exploratory puzzle map 
+ survive the streets of cairo 
+
+ - questing 
+ - challenges 
+ - landmarks 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+                DEV NOTES 
+
+ THE SIDGE OF CAIRO 
+ 
+ questing 
+ - 25
+ - speak with an alien 
+ - try madam m corner coffe 
+
+ challenge 
+ - 24 hours 
+ - create your own map
+
+ landmarks 
+ - obelisk 
+ - corner at m 
+ - nile
+ - mausoleum 
+ - ramses square 
+
+ settings 
+ - per roll max 24 img
+ - start budget range )0( assigned roll
+ - agent snitch tips:enable \\
+                      \\ safe.danger zone
+ - name each monument )0( 
+                    start.inbetween level 
+
+ rolls
+ - alien 
+ - beggar 
+ - immigrant 
+ - tourist 
+ - else
+
+ comic++ courier new
+
+ location.ip
+ - battlefield greek campus 
+ - crak news print corner big boys
+ - start m
+
+ state persistant coop game
+ players // colum... 
+ npc // 
+ cc // sea people 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ SEJM BOOK A TOUR 
+
+ old cairo 
+ pharaonic egypt 
+ art scene cairo 
+ kids monument locations cairo 
+ punic ips
+
+ >>> costume location <<< 
+ 
+ - collection ips
+ - offline maps 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ home
+
+   TOUR  
+ - aswan
+ - luxor 
+ - urgada
+ - cairo 
+ - sharm el seik 
+ - egypt 
+
+   LANDMARK
+ - philae temple 
+ - broken obelisk 
+ - valley kings.queens
+ - museum mummy 
+ - pyramids
+ - siwa oasis 
+ - temple x.y
+ 
+ accommodation
+
+ zirka 200$
+ 1000 egyptian x 2 food 
+ 140-150 $ equipment 
+ 1000 × 2 salary expenses 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ 
+ - - - - - - - - - - - - - - - - - - - - 
+ vagonm ------------------------------- 4
+ - - - - - - - - - - - - - - - - - - - - 
+ 
+ travel notification across 
+ sudanese territory from 
+ ivica de nova
+
+ inherited position 
+ commander yugoslovenian military 
+
+ active position 
+ chef security strategist 
+ project watergate 
+
+ request for consular appointment with 
+ sudanese officials from the military and
+ diplomatic sector 
+
+ main topic: project watergate 
+ assembly location: red zone
+
+ optional topics and considerations
+ - political recognition and cooperation 
+   with the new social entity 
+ - security guarantee and consultation 
+   to and from assembly.location red zone
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ on a private note + deputies 
+ I just finished my middle eastern tour 
+ with egypt as my last destination 
+ sudan will be the first african country
+ to visit and discuss watergate
+ implications in person 
+ having that in consideration 
+ I would appreciate recommendations and
+ thoughts for my travel route across 
+ east african territory 
+ my departure for sudan begins 
+ immediately after the consular briefing 
+ entry point at the land crossing border 
+ between egypt and sudan 
+ I travel alone without escort and use 
+ public transport 
+
+ TOURS
+ - office space suggestion
+ - sightseeing recommendation
+ - ore production for wgate
+   infrastructure 
+ - movie location / the search for black
+                    mummy essence 
+ - game design / element unlished 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+   VAGONM
+ * project security analysis and risk 
+   assessment 
+ * implementation on wetter vortex ban
+
+ unlike suborbital and deep space 
+ platform infrastructure 
+ sea.floor ring infrastructure faces 
+ additional risks that need to be 
+ taken in account 
+
+   THREATS 
+ - unaccounted tera circle.clusters 
+ - failier to implement planet wide 
+   mad doctrine by flag sector 
+ - access to wetter.vortex technologies 
+   by individuals and companies ~hunt.on
+ - ring delivery from flag to assembly.ip
+
+ PROJECT RECOMMENDATIONS 
+
+ training new.generation security force 
+ and replacement on the temporary vagonm
+ security staff 
+
+ creation on political entity of 
+ third kind 
+ 
+ severing all ties with the flag sector 
+ and their institutional derivatives 
+
+ flag realm companys involved in 
+ watergate to move at watergate territory 
+
+ aggressive startups competition
+ initiatives 
+
+ compiling on linear projections from 
+ different.any type.s in to 
+ antenna datasets 
+
+ encouragement planet wide to all social 
+ circles for independent research and
+ development on diverse sea.floor 
+ infrastructure
+
+ versatility in design and datasets
+ collected will strengthen each new
+ environmental security version 
+ 
+ TOPICS
+ - sea floor locking mechanisms 
+ - ring bridges 
+ - city sector dividers / social / mili
+ - eat.drink.see.do activities 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ NOTES 
+
+ dubai on water 
+ ring design + pylon 
+ low height vertical construction are
+ with lower environmental security 
+
+    |
+    |.  more
+    |.  weight 
+ ----------------------------
+    |.  more
+    |.  stable 
+    |
+    
+    tested with high environmental
+    security 
+
+ LEGACY TEST SITES 
+ * black sea / soviet era
+ * venezia / renaissance 
+ * la manche / fr+gb ww
+ * jap
+
+ PROMOTION
+
+ watergate public announcement on 
+ national level will be executed 
+ independent from the global promotion 
+ matter and responsibility intended 
+ souly for the national authorities 
+ 
+ global promotion will be streamed live
+ at security summit in south east asia 
+ as first speaker I will open the summit 
+ with statement for assembly location 
+ yell
+
+ yea~ asia beats the west (us+russia) 
+      in development and production on 
+      sea floor.rings
+
+ EVENTS 
+
+ prime promotion live stream 
+ models runway on floating sea.plates 
+ accompanied by music artists from first 
+ five assembly locations 
+
+ XX  xx ××
+
+ challenge red zone 
+ - assembly pyramid on sea.floor rings 
+
+
+ - - - - - - - - - - - - - - - - - - - - 
+ vm ----------------------------------- 5
+ - - - - - - - - - - - - - - - - - - - -
+
+ MISSION find - add 
+ usually helps to clear the main bridge 
+    (X) 
+ from any existing traffic 
+ symbol that does that is the clear icon
+     x
+ mission: find and press x
+ // pulse interruption 
+    bp comment on pulse 
+    good job nerd without even knowing 
+    the result 
+    no no seriously it should be bottom 
+    left corner of the terminal 
+
+ --- add ---
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ MISSION 
+ now lets see what we have
+ select one of the options 
+   bounty a thing 
+   recipe 
+   location 
+   news
+   ui.ux, symbol, full screen, tc.divider
+   pulse
+   bp
+
+ early entanglement 
+       404     site.link )0( home
+ rule  visible    hide      __
+ (x)    add  )0(  x           | pulse
+       hide       visible   __|
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+          VM  |  LOBY  |  BP
+
+ what you want
+ lost? 
+ disappointed? 
+ you don't care 
+
+ try the pulse if he is not working 
+ you have a problem 
+ >--- pulse ---<
+ if the pulse didnt work press the button 
+ below 
+ >--- summary.environment ---<
+ >--- select familiar topic ---<
+ >--- ET account ---<
+ >--- anketa ---<
+
+ - - - - - - - - - - - - - - - - - - - - 
+ 
+ self.deleting bp section entrys until
+ bp.log is cleared from any entry 
+ the vm.user.id has effectively finished 
+ the bp quests by auto.clear the
+ bp.symbol from (X) menu
+
+
+ - - - - - - - - - - - - - - - - - - - -
+ log ---------------------------------- 6 
+ - - - - - - - - - - - - - - - - - - - -
+
+ N8N
+ another artifact discovered 
+ production date 1400-1600 rotations
+
+ SYS
+ ion beam tech blueprint origin detected
+
+ ~sys
+ designation columbian 
+ ~time range approx 
+ ~cross.reference symbol.pool with 
+  M.W.E
+ ~display matching cultural entanglement 
+ ~research: bone knacking 
+ 
+ ~by serving yourself you serve me
+
+ - - - - - - - - - - - - - - - - - - - -
+ beach bar wallet midbelt.nile -------- 7
+ - - - - - - - - - - - - - - - - - - - -
+ 
+ date, saldo, order, 
+ 29.10, 360, 3stella, 
+ 30.10, 490, 1cola 1lemint 1kofta 1beefBur,
+ 31.10, 1640, 2fish 2chikenSoup 5stella 1sWater,
+ 31.10, 340, 1yogurt 1egg 1beans 1felafel 1sWater 1tunaSalat, 
+ 02.11, 180, 1stella 1lemint,
+ 03.11, 150, 1coffeTurk 1lemint 1potatoFried,
+ deposit3150!400
+ 07.11, 60, 2tee,
+ 08.11, 330, 1tomatoCheese 1felafel 1hibiscus 1lemonJuice 1beans 1cola,
+ 09.11, 290, 1stella 1sWater 1margarita,
+ 09.11, 850, 3stella 1margarita 1lemon 1pizzaMeat,
+ 09.11, 190, 1margarita 1cola,
+ deposit1720!550
+ 11.11, 400, 1cola 1sprite 2chickenBur,
+ 11.11, 480, 4stella,
+ 11.11, 210, 2lemon 1potato 1teeMint 1sWater, 
+ 11.11, 80, 1coffeNess 1cola, 
+ 11.12, 30, 1tee,
+ 11.13, 290, 2bWatter 1chickenBur 1lemint, 
+ 11.13, 70, 1coffeTurk 1tee,
+ 11.13, 560, 1kofta 1lemon 1pizzaMeat 1stella, 
+ 11.14, 80, 1hibiscus 1cola, 
+ 11.17, 1030, 1stella 2bWatter 1tee 1sWater 1yogurt 1kofta 2chikenRice, 
+ deposit750
+ 11.18, 550, 1teeCleave 1chickenSoup 1fishRice,
+ 11.20, 40, 1coffeTurk, ! shift1 wallet3
+ 11.22, 470, 1sprite 1kofta 1cola 1pizzaChiken,
+ 11.24, 670, 2chikenBur 2stella 1teeMint 1lemon, 
+ deposit1120
+ 11.27, 40, 1coffeTurk,
+ 11.30, 40, 1coffeTurk, 
+ 12.02, 40, 1coffeTurk, 
+ 12.02, 100, 1lemint 1hibiscus, 
+ 12.02, 300, 1teeMint 1chickenSoup, 
+ deposit520
+ 12.09, 310, 1kofta 1coffeNessBlack 1coffeNessMilch, 
+ 12.09, 230, 1chickenBur 1mangoJuice,
+ 12.10, 40, 1coffeTurk, 
+ 12.10, 200, 2potato 2coffeNessMilch,
+ 12.11, 100, 1cola 1lemint, 
+ 12.12, 60, 1tee 1bWatter,
+ 12.12, 100, 1potato 1egg, 
+ 12.13, 110, 1potato 1cheeseTomato, 
+ 12.15, 90, 1teeMint 1coffeNessMilch, 
+ 12.15, 30, 1tee,
+ 12.16, 100, 1coffeNessBlack 1yogurt,
+ 12.17, 120, 2lemonMint,
+ 12.17, 40, 1coffeTurk, 
+ 12.17, 120, 2lemonMint, 
+ 12.17, 120, 1stella, 
+ deposit1100!-1stella 
+ 12.18, 50, 1lemon, 
+ 12.19, 40, 1coffeNessBlack,
+ 12.19, 20, 1sWater, 
+ 12.20, 650, 1redWine 1pizzaVege,
+ deposit600
+ 12.22, 110, 1lemonMint 1pastaCheese,
+ 12.22, 100, 1lemonMint 1cola, 
+ 12.22, 40, 1teeMint, 
+ 12.22, 530, 1bWatter 2fish,
+ 12.23, 80, 2coffeTurk, 
+ 12.23, 620, 1stella 1lemonMint 2kofta,
+ 12.23, 160, 1stella 1hibiscus, 
+ 12.23, 250, 2lemon 1pizzaVege,
+ deposit 
+ 24.12.25, 100, 1lemonMint 1cola,
+ 24.12.25, 570, 1tee 1coffeTurk 2fish,
+ deposit420
+ 24.12.26, 660, 2stella 1lemon 2cola 1pizzaChiken, 
+ 24.12.26, 600, 5stella, 
+ 24.12.26, 300, 1coffeTurk 1chickenRice, 
+ 24.12.26, 1000, 1redWine 1whiteWine,
+ 24.12.26, 1030, 3stella 1fish 1chickenBur 1hibiscus 1potato, 
+ deposit2450! 11stella 3590/1320 11×35/2270÷3/385 756/1141/
+ 24.12.27, 100, 1lemonMint 1teeMint, 
+ 24.12.29, 460, 1fish 2cola 1felafel 2coffeTurk, 
+ 24.12.29, 150, 1stella 1tee, 
+ deposit480
+ 24.12.30, 80, 1coffeTurk 1teeMint, 
+ 24.12.30, 1750, 7stella 1lemonMint 3fish 2felafel,
+ 24.12.30, 280, 1kofta 1lemonMint, 
+ 24.12.31, 80, 2teeMint,
+ deposit1440
+ 01.01, -80, 1lemonGrass 1felafel, !wall2
+ 01.01, -80, 1teeMint 1coffeTurk, !wall2
+ 01.02, 160, 2teeMint 1stella, ! terry
+ 01.02, 80, 1teeCleave 1teeMint, ! chineskorean
+ 01.02, 390, 2stella 1margarita, ! mkd.view
+ 01.03, 80, 1teeMint 1coffeTurk, ! sirokairo
+ deposit490
+ 
+ 
+ - - - - - - - - - - - - - - - - - - - -
+ dark origin -------------------------- 8
+ - - - - - - - - - - - - - - - - - - - - 
+ 
+ THE AFRICAN SPACE PROGRAM 
+
+ as part of core sapien generational 
+ target.destination solar colonization 
+ ... 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ SUBNET AS A SECRET 
+
+ the decision
+ subnet existence to keep it secret 
+ as prime suborbital defensive corridor 
+ was a decision to be linked.entangled 
+ with the developing milestones from the 
+ african space program and core sectors 
+ from the media industry 
+ decision agreed upon in the league of
+ nations during the world war
+
+ after the war as initial host of the 
+ program performed the non aligned 
+ movement and parallel with its demise
+ it shifted.fractalized worldwide across 
+ industry sectors most notably the music 
+ industry and television 
+ the final milestone destination was.is
+ planet wide unrestricted access to it by
+ anyone with compatible hardware.terminal 
+
+ - - - - - - - - - - - - - - - - - - - - 
+ 
+ DISCOVERED 
+
+ subconscious mechanics and their 
+ manipulation applicable at agi growth 
+ programs and in most of cases by animal 
+ circles
+ recognized and tested not only by the 
+ sapien species but by the majority of
+ mamuls
+
+ pre post conceptualize targeting is 
+ the default method and practice for
+ conflict resolutions amongst subnet 
+ prime networks and in some case
+ scenarios for entry.exit a certain 
+ project endeavor 
+
+ * 
+ this mechanic.practice is immune 
+ to legal responsibility in any country 
+ under any circumstances
+ it is the core mechanic during
+ implementation of the mad doctrine
+ (mutual assured destruction) a common
+ doctrine and msr.stat mandatory by
+ development process on any generational 
+ project.endeavor 
+ it increases security and resolvement
+ whenever present 
+ agreed and requested by all participants 
+
+ ~have in mind that at the same time 
+  it represents the greatest treat to
+  world security ~by unaccounted subnet 
+  networks or individuals
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ SECURITY 
+
+ security and other conflict resolutions
+ are performed internally between
+ networks with or without notification to
+ national security authoritys
+ exception are project resolutions with 
+ independent forces covered by ...
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ NETWORKS 
+
+ origin type
+ - civil
+ - military
+ 
+ derivatives 
+ - generational 
+ - local
+
+ versioning
+ - per species.pool
+ - per sector.industry 
+
+ gen.wsw
+ - per project 
+ - per sector 
+ - per industry 
+
+ entities 
+ - sapien 
+ - android
+ - ai.conscience 
+ - hector 
+ - cortana
+ 
+ network entry.msr stats
+ - exit.milestone: continental division 
+ - security recommendations: none
+ - wgate compliance: mandatory 
+ - linguistic compliance: optional 
+ - fact: middle is not the center
+
+ COMMONS
+
+ network communication across subnet is
+ agreed upon individually between
+ one or more networks 
+
+ militarily network communication is
+ performed by project requirements
+
+ history recognize shapes colors class
+ and items as common practice true out 
+ subnet environments 
+
+ ... be aware ... subnet principal
+ core method oF ABSTRACT DELIVERY 
+               !? 'thing of the past' !? 
+
+ military ground specifications in
+ any.scenarios under
+ any.circumstances : DEADLY 
+
+ ... 
+
+ - - - - - - - - - - - - - - - - - - - -  
+ 
+ de nova science foundation   E
+ baby metal foundation        W
+ everyone is a murderer and.or........... 
+
+
+ - - - - - - - - - - - - - - - - - - - -
+ continental cc ----------------------- 9
+ - - - - - - - - - - - - - - - - - - - -
+
+ tribal gateway and sanctuary for stellar 
+ ETs and companions with ip.locations 
+ true out the solar plane 
+ fueled by interests from the various 
+ clans guilds and networks present in
+ the sector 
+
+ svg_________CONTINENTAL lLL_____________
+ sector                      midbelt.nile
+
+       
+                 EXIT
+                  CC
+                 ENTER
+
+ location.ip                        aswan
+     
+     --------------------------------
+     HALLS  |  LOBY  |  DEPO  |  JOBS
+     --------------------------------
+    grid24  |  punic |   Cc   |
+            | hectik |
+
+ - guest book 
+ - staff
+ - terms 
+ - expo grid24
+ - jobs board 
+ - bounty board 
+ - flash depo
+ - vm.news
+ - crak.tb
+ - startup space
+                   <----- sort collection 
+ 
+ - - - - - - - - - - - - - - - - - - - - 
+
+ city of urok <----- first appearance
+ hosting solar architecture 
+ - questing 
+ - halls 
+ - jobs
+ - aswan.ip.list
+ - bw.grid
+ - 24
+ - craks
+ - topics 
+ - dataset.ux
+ - flash.depo
+ - development.ip
+
+ continental 
+ vm adventure 
+ startup initiative 
+ grid24 
+ rebel city: azwan
+ cc rank: punic survivor 
+ color depth: BW range
+
+ take part in flag realm fall 
+ expirience trybal lifestyle across 
+ the solar plane
+
+ MOTIVES
+ features state persistent expirience 
+ entanglement with subnet entities 
+ a trybal location to call home each time 
+ you visit 
+ real time item.recognition tracking 
+ suborbital training center access 
+ DSD.screening on compatible.candidates 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+ ACTIONS
+
+ add         YOU GOT ANY OTHER IDEA
+ achieve     24 craks / hydra distribution max24
+ setting     vm.soul.id )0( with first crak per unit 
+ bp.log      find the questing board 
+ add         ip \ vm location.Depo / online.offline 
+             location.job 
+ set         default hall grid 24
+ ET ability  on landing implode.explode execution 
+ ET EXE      continental cc
+
+ - - - - - - - - - - - - - - - - - - - -
+ scraps ------------------------------ 10
+ - - - - - - - - - - - - - - - - - - - -
+
+  LOCATION                         SECTOR
+ -4 microspace rental           immobilie 
+ -3 incubator // wgate map addressing trybal
+ -2 soul registry                resource 
+ -1 asian consulate                 wgate
+  0 damage ink                     gaming 
+
+              CITY CENTER 
+
+  1 new street asara almustafa     hostel 
+  2 xyz                         apartment 
+  3 trips
+
+ citycenter.42web.io                   ip 
+ rudi ET.apprentice        his story mine 
+ location management app       vm plug-in 
+ damage ink                          grid
+ wgate soul registry                 list
+ get a room                        plugin
+ 
+ - - - - - - - - - - - - - - - - - - - - 
+ 
+ self.publishing + distributions
+ organic growth 
+ WANTED spooky bits open positions
+ taskbar with priority marks
+ budget mechanism / start virtual salary flat or else 
+ Dooooooo.team consulting 
+ ppp rent a room 
+ ppp cairo police department awards 
+     tourist best background expirience 
+     per country 
+
+ SECTORS management 
+
+ - publicity    yosef
+ - dev.         yosef friend 
+ - consulting   senior voice 
+ - hr           ... 
+ - legal        ... 
+
+ - - - - - - - - - - - - - - - - - - - -
+
+ PRODUCT
+ book                    subnet insights 
+ eatable                        coffe at
+ newspaper                     crak news
+ course                        0 gravity
+ app.feature               soul registry 
+
+ SERVICES 
+ - branding 
+ - publicity 
+ - web dev
+ - consulting 
+ - rent a slave 
+
+ - - - - - - - - - - - - - - - - - - - - 
+
+               OPENING EVENT
+                 CEREMONY 
+             --- ADD DATE --- 
+
+
+                     0%
+                 FUNDRAISING 
+                   1\n.a
+
+
+ office items        62%          website
+          INFRASTRUCTURE ASSEMBLY 
+ office locations                projects 
+
+
+ senior vote         43%              dev
+ staff          TEAM ASSEMBLY        pets
+ management                     creatives
+
+
+                    100%
+       MARKET SECTOR.LOCATION RESEARCH
+ 
+ 10 billion souls  
+ 9 planets 
+ xy moons 
+ asteroid belts 
+ two prime species 
+ countless subspecies 
+
+                  ROAD MAP
+
+ 
+ ________________________________________
+ BILLBOARD - - - - - - - - - - - - - - - 
+
+  
+            
+                 QUARANTINE 
+                    1 st 
+               birthday party 
+               -------------  
+               -------------  
+                 NONE OF YOU 
+                     ARE 
+                   INVITED 
+
+
+ DESERT VALLEY --------------------------
+ official zombie feluca hunting permit --
+ permit number BR074198 -----------------
+ ----------------------------------------
+ ----------------------------------------
+ ----------------------------------------
+
+
+
+
+
+
+
